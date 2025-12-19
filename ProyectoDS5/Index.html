@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar</title>
+    <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+
+        <div class="esfera-animada">
+            <div class="contenedor-rotacion">
+                <div class="hemisferio-superior"></div>
+                <div class="hemisferio-inferior"></div>
+                <div class="banda-central"></div>
+                <div class="boton-nucleo"></div>
+                <div class="nucleo-interno"></div>
+            </div>
+        </div>
+
+        <div class="area-contenido">
+
+            <div class="seccion-cabecera">
+                <h1>POKÉMON FINDER</h1>
+            </div>
+
+            <div class="panel-navegacion">
+                <a href="Index.html">🔍BUSCAR</a>
+                <a href="historico.html">📜HISTÓRICO</a>
+                <a href="vs.html">⚔️VS</a>
+                <a href="favoritos.html">❤️FAVORITOS</a>
+            </div>
+
+            <div class="interfaz-busqueda">
+                <div class="contenedor-selector">
+                    <select class="selector-metodo" id="metodo-busqueda">
+                        <option value="pokemon">👾POKÉMON</option>
+                        <option value="habilidad">⚡HABILIDADES</option>
+                    </select>
+                </div>
+                <input type="text" class="entrada-consulta" id="consulta-busqueda" placeholder="NOMBRE O ID...">
+                <button class="boton-accion" id="ejecutar-busqueda">BUSCAR</button>
+            </div>
+
+            <div id="notificacion-error" class="notificacion-error" style="display:none;"></div>
+
+            <div id="tarjeta-resultado" class="detalles-criatura" style="display:none;">
+                <div class="contenedor-imagen" id="imagen-criatura"></div>
+                <h2 class="nombre-criatura" id="titulo-criatura"></h2>
+                <div class="divisor-titulo"></div>
+                <div class="contenedor-tipos" id="tipos-criatura"></div>
+                <p class="etiqueta-habilidades"><strong>HABILIDADES</strong></p>
+                <div class="contenedor-habilidades" id="habilidades-criatura"></div>
+                <ul class="lista-estadisticas" id="estadisticas-criatura"></ul>
+                <div class="indicador-favorito" id="icono-favorito"></div>
+                <div class="divisor-punteado"></div>
+                <div class="seccion-evolucion">
+                    <strong>CADENA DE EVOLUCIÓN</strong>
+                    <div class="ruta-evolucion" id="secuencia-evolucion"></div>
+                </div>
+            </div>
+
+            <div id="visualizacion-habilidad" class="detalles-caracteristica" style="display:none;">
+                <div class="cabecera-caracteristica">
+                    <span class="icono-destello" id="destello-caracteristica">✨</span>
+                    <span class="nombre-caracteristica" id="titulo-caracteristica"></span>
+                    <span class="identificador-caracteristica" id="id-caracteristica"></span>
+                </div>
+                <div class="divisor-titulo"></div>
+                <div class="titulo-efecto">EFECTO</div>
+                <div class="texto-efecto" id="efecto-caracteristica"></div>
+                <div class="titulo-grid-habilidad" id="titulo-grid-caracteristica"></div>
+                <div class="grid-pokemones" id="grid-caracteristica"></div>
+            </div>
+        </div>
+    </div>
+     <script src="shared.js"></script>
+</body>
+</html>

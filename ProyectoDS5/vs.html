@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS</title>
+    <link rel="stylesheet" href="shared.css">
+</head>
+<body>
+    <div class="contenedor-principal">
+
+        <div class="esfera-animada">
+            <div class="contenedor-rotacion">
+                <div class="hemisferio-superior"></div>
+                <div class="hemisferio-inferior"></div>
+                <div class="banda-central"></div>
+                <div class="boton-nucleo"></div>
+                <div class="nucleo-interno"></div>
+            </div>
+        </div>
+
+        <div class="area-contenido">
+            <div class="seccion-cabecera">
+                <h1>⚔️ POKÉMON VS ⚔️</h1>
+            </div>
+
+            <div class="panel-navegacion">
+                <a href="Index.html">🔍BUSCAR</a>
+                <a href="historico.html">📜HISTÓRICO</a>
+                <a href="vs.html">⚔️VS</a>
+                <a href="favoritos.html">❤️FAVORITOS</a>
+            </div>
+
+            <div class="bloque-central">
+
+                <div class="fila-busqueda-principal">
+                    <div class="grupo-busqueda">
+                        <div class="caja-busqueda-principal">
+                            <input id="pokemon-uno" class="entrada-consulta" placeholder="POKÉMON 1...">
+                        </div>
+                        <button id="boton-buscar-uno" class="boton-buscar-rojo">BUSCAR</button>
+                    </div>
+
+                    <div class="vs-pequeno">VS</div>
+
+                    <div class="grupo-busqueda">
+                        <div class="caja-busqueda-principal">
+                            <input id="pokemon-dos" class="entrada-consulta" placeholder="POKÉMON 2...">
+                        </div>
+                        <button id="boton-buscar-dos" class="boton-buscar-rojo">BUSCAR</button>
+                    </div>
+                </div>
+
+                <div class="superposicion-batalla">
+                    <div class="rectangulo-superpuesto">
+                        <span class="etiqueta-batalla">⚔️ ¡BATALLAR!</span>
+                    </div>
+                </div>
+
+                <div class="tarjetas-centro">
+                    <div id="tarjeta-uno" class="marcador-tarjeta">?</div>
+                    <div class="espadas-medio">⚔️</div>
+                    <div id="tarjeta-dos" class="marcador-tarjeta">?</div>
+                </div>
+            </div>
+
+            <div class="caja-inferior">
+                <div class="espadas-grandes">⚔️</div>
+            </div>
+
+            <div id="resultado-combate" class="resultado-batalla" style="display:none;">
+                <h2 class="titulo-batalla">⚔️ RESULTADO DE LA BATALLA ⚔️</h2>
+                <div class="linea-punteada-batalla">-------------------------------------</div>
+
+                <div class="tarjetas-batalla">
+                    <div id="tarjeta-resultado-uno" class="tarjeta-resultado-batalla"></div>
+                    <div class="vs-batalla">VS</div>
+                    <div id="tarjeta-resultado-dos" class="tarjeta-resultado-batalla"></div>
+                </div>
+                
+                <div class="linea-punteada-batalla">------------------------------------</div>
+
+                <h3 class="titulo-analisis">📊 ANÁLISIS DE BATALLA</h3>
+                <div id="ventajas-tipo" class="caja-analisis"></div>
+
+                <div class="grupo-analisis">
+                    <h3 class="subtitulo-analisis">📈 COMPARACIÓN DE STATS</h3>
+                    <div id="comparacion-estadisticas" class="caja-analisis">
+                        <div class="titulo-ventajas">⚡ VENTAJAS DE TIPO</div>
+                        <div class="divisor-ventajas"></div>
+                        <div class="lista-estadisticas"></div>
+                    </div>
+                </div>
+
+                <div class="grupo-analisis">
+                    <h3 class="subtitulo-analisis">🧮CÁLCULO DEL PUNTAJE</h3>
+                    <div id="calculo-puntuacion" class="caja-analisis"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="shared.js"></script>
+</body>
+</html>
